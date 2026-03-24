@@ -1,0 +1,28 @@
+Tech Challenge Fase 3 - 10NETT
+
+Grupo: [NUMERO_DO_GRUPO]
+
+Participantes:
+- [NOME_COMPLETO_1] - Discord: [USUARIO_DISCORD_1]
+- [NOME_COMPLETO_2] - Discord: [USUARIO_DISCORD_2]
+- [NOME_COMPLETO_3] - Discord: [USUARIO_DISCORD_3]
+- [NOME_COMPLETO_4] - Discord: [USUARIO_DISCORD_4]
+
+Documentação:
+- Repositório principal / README da entrega: https://github.com/devuni/FCG-TechChallenge
+
+Repositórios:
+- API Gateway: https://github.com/devuni/fcg-api-gateway
+- Catalog API: https://github.com/devuni/fcg-catalog-api
+- Functions: https://github.com/devuni/fcg-functions
+- Notifications API: https://github.com/devuni/fcg-notifications-api
+- Orchestration: https://github.com/devuni/fcg-orchestration
+- Payments API: https://github.com/devuni/fcg-payments-api
+- Users API: https://github.com/devuni/fcg-users-api
+- Contracts: https://github.com/devuni/fiap-cloud-games-contracts
+
+Vídeo:
+- [COLE_AQUI_O_LINK_DO_VIDEO]
+
+Resumo da entrega:
+A solução implementa uma arquitetura de microsserviços com API Gateway, processamento assíncrono orientado a eventos com Azure Service Bus, funções serverless em Azure Functions, persistência de eventos por meio de audit log, e execução em cloud. O fluxo validado contempla criação de jogo, compra assíncrona, processamento de pagamento, atualização da biblioteca do usuário e registro de auditoria do evento payment.processed.
